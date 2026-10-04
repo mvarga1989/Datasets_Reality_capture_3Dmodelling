@@ -25,6 +25,7 @@
 - [ISPRS dataset collection](https://www.isprs.org/resources/datasets/)
 - [MicMac datasets](https://micmac.ensg.eu/index.php/Datasets)
 - [Harvest 4d datasets](https://harvest4d.org/index.html%3Fp=1367.html)
+-[Hilti SLAM dataset 2021-2026](https://hilti-challenge.com/dataset-2026)
 - [NOAA Library Photogrammetry Datasets](https://discover.library.noaa.gov/discovery/search?query=any,contains,photogrammetry&tab=Everything&search_scope=MyInst_and_CI&vid=01NOAA_INST:NOAA&mfacet=rtype,include,datasets,1&lang=en&offset=0&pcAvailability=true)
 - [Open Drone Map datasets](https://www.opendronemap.org/odm/datasets/)
 - [Open Drone Map datasets 2](https://community.opendronemap.org/c/datasets/10)
@@ -45,6 +46,7 @@
 
 # Individual datasets
 
+- [Drone imagery and Digital Surface Model (DSM) of coastal landslide between Chale and Blackgang, southern Isle of Wight](https://researchportal.port.ac.uk/en/datasets/dataset-for-erasmus-ka2-3dtelc-project-data-drone-imagery-and-dig/)
 - [Kandiyohi County Landfill](https://community.opendronemap.org/t/kandiyohi-county-landfill/25254)
 - [Concrete stairs in urban park of Crevillent, Alicante (Spain)](https://zenodo.org/records/15063641)
 - [Kladno railway station point cloud](https://zenodo.org/records/14221915)
