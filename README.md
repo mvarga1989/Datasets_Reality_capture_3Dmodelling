@@ -25,7 +25,7 @@
 - [ISPRS dataset collection](https://www.isprs.org/resources/datasets/)
 - [MicMac datasets](https://micmac.ensg.eu/index.php/Datasets)
 - [Harvest 4d datasets](https://harvest4d.org/index.html%3Fp=1367.html)
--[Hilti SLAM dataset 2021-2026](https://hilti-challenge.com/dataset-2026)
+- [Hilti SLAM dataset 2021-2026](https://hilti-challenge.com/dataset-2026)
 - [NOAA Library Photogrammetry Datasets](https://discover.library.noaa.gov/discovery/search?query=any,contains,photogrammetry&tab=Everything&search_scope=MyInst_and_CI&vid=01NOAA_INST:NOAA&mfacet=rtype,include,datasets,1&lang=en&offset=0&pcAvailability=true)
 - [Open Drone Map datasets](https://www.opendronemap.org/odm/datasets/)
 - [Open Drone Map datasets 2](https://community.opendronemap.org/c/datasets/10)
@@ -38,8 +38,8 @@
 - [Trimble Geospatial datasets](https://geospatial.trimble.com/en/datasets)
 - [UAV/RGB data](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Skaloud%2C%20Jan%22&f=resource_type%3Adataset&l=list&p=1&s=10&sort=bestmatch)
 - [Szenergy Datasets](https://github.com/szenergy/awesome-lidar#datasets)
-- [UNAVCO TLS datasets](https://tls.unavco.org/projects/)
-- [UNAVCO SFM datasets](https://tls.unavco.org/sfm_projects)
+- [UNAVCO (now EarthScope) TLS datasets](https://tls.unavco.org/projects/)
+- [UNAVCO (now EarthScope) SFM datasets](https://tls.unavco.org/sfm_projects)
 - [Reconstruction Dataset](https://github.com/rperrot/ReconstructionDataSet)
 - [Wingtra UAV datasets](https://wingtra.com/mapping-drone-wingtraone/aerial-map-types/data-sets-and-maps/)
 
@@ -59,15 +59,14 @@
 - [Photogrammetry Images from DJI P4, point clouds scripts and supporting data](https://data.4tu.nl/articles/dataset/Photogrammetry_Images_from_DJI_P4_point_clouds_scripts_and_supporting_data/14865225/1)
 - [Drone / Unmanned Aerial Vehicle raw and processed photogrammetry data, supporting the MSc thesis work 3D River Discharge Modelling using UAV photogrammetry](https://data.4tu.nl/datasets/63a75bfc-4845-4827-9840-da9f710efb36/1)
 - [Rooms University Zürich](https://www.ifi.uzh.ch/en/vmml/research/datasets.html)
-- [Original point cloud from laser scanning of the Kladno railway station](https://zenodo.org/records/14221915)
 - [Omni Warsaw Dataset](https://github.com/MapsHD/OmniWarsawDataset?tab=readme-ov-file)
 - [Mesoscopic_photogrammetry_with_an_unstabilized_phone_camera](https://figshare.com/articles/dataset/Mesoscopic_photogrammetry_with_an_unstabilized_phone_camera_-_datasets/13363574)
 
 # Datasets for point cloud classification
 
 - [ISPRS Benchmark on Semantic Segmentation of High-Resolution 3D Point Clouds and Meshes](https://www.isprs.org/resources/datasets/benchmarks/)
-- GitHub - meidachen/STPLS3D: Synthetic and real-world 2d/3d dataset for semantic and instance segmentation (BMVC 2022 Oral)
-- GitHub - QingyongHu/SensatUrban: Urban-scale point cloud dataset (CVPR 2021 & IJCV 2022)
+- [STPLS3D](https://github.com/meidachen/STPLS3D): synthetic and real-world 2D/3D dataset for semantic and instance segmentation (BMVC 2022 Oral)
+- [SensatUrban](https://github.com/QingyongHu/SensatUrban): urban-scale point cloud dataset (CVPR 2021 & IJCV 2022)
 - Campus3D (storage format is kind of weird, needs some normalization)
 - DublinCity – V-SENSE (LiDAR)
 
@@ -91,10 +90,10 @@
    - LiSurveying provides 360 degrees of sensor coverage in multiple locations of the scene, where multiple scans are integrated to obtain a massive point-cloud representation.
    - LiSurveying provides rich data for research on object classification, semantic segmentation, and object detection for complex outdoor scenes.
 - [An open-source photogrammetry workflow for reconstructing 3D models](https://osf.io/b39yx/)
--  KITTI
+-  [KITTI](https://www.cvlibs.net/datasets/kitti/)
    - a pioneer multimodal dataset that includes point-clouds from a LiDAR sensor as well as front-facing stereo images and GPS/IMU data. This dataset with 8 classes is useful for AV applications using MLS point-clouds and front-facing stereo images. This dataset contains about 15k point-cloud frames with 200k 3D bounding boxes on 22 different scenes.
--  Paris-Lille-3D
--  Toronto-3D
+-  [Paris-Lille-3D](https://npm3d.fr/paris-lille-3d)
+-  [Toronto-3D](https://github.com/WeikaiTan/Toronto-3D)
 
 # Search portals
 
@@ -112,10 +111,10 @@
    - Reference Benchmark Data and Deep Learning Models for Landslide Detection
    
 # Websites where you can download the Lidar datasets for free
-- USGS Earth Explorer
-- NOAA Digital Coast
-- Open Topography
-- National Ecological Observatory Network (NEON).
+- [USGS EarthExplorer](https://earthexplorer.usgs.gov/)
+- [NOAA Digital Coast](https://coast.noaa.gov/digitalcoast/)
+- [OpenTopography](https://opentopography.org/)
+- [National Ecological Observatory Network (NEON)](https://data.neonscience.org/)
 
 # Useful links 
 
