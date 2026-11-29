@@ -60,6 +60,7 @@
 - [Drone / Unmanned Aerial Vehicle raw and processed photogrammetry data, supporting the MSc thesis work 3D River Discharge Modelling using UAV photogrammetry](https://data.4tu.nl/datasets/63a75bfc-4845-4827-9840-da9f710efb36/1)
 - [Rooms University Zürich](https://www.ifi.uzh.ch/en/vmml/research/datasets.html)
 - [Omni Warsaw Dataset](https://github.com/MapsHD/OmniWarsawDataset?tab=readme-ov-file)
+- [LiDAR point cloud of the West Hall, Faculty of Architecture and the Built Environment, TU Delft (ZEB Horizon handheld scanner, several point densities, 2025)](https://research.tudelft.nl/en/datasets/lidar-point-cloud-data-of-west-hall-of-faculty-of-architecture-an/)
 - [Mesoscopic_photogrammetry_with_an_unstabilized_phone_camera](https://figshare.com/articles/dataset/Mesoscopic_photogrammetry_with_an_unstabilized_phone_camera_-_datasets/13363574)
 
 # Datasets for point cloud classification
@@ -103,6 +104,7 @@
 - [Zenodo search](https://zenodo.org/search?q=metadata.subjects.subject%3A%22Point%20Clouds%22&f=resource_type%3Adataset&l=list&p=2&s=10&sort=bestmatch)
 - [Zenodo search 2](https://zenodo.org/search?q=metadata.subjects.subject%3A%22UAV%22&f=resource_type%3Adataset&l=list&p=1&s=10&sort=bestmatch)
 - [Data in Brief search](https://www.sciencedirect.com/search?qs=photogrammetry&pub=Data+in+Brief&cid=311593)
+- [TU Delft research portal, LiDAR datasets](https://research.tudelft.nl/en/datasets/?search=lidar)
 
 - [FigShare](https://figshare.com/)
 
