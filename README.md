@@ -62,6 +62,7 @@
 - [Omni Warsaw Dataset](https://github.com/MapsHD/OmniWarsawDataset?tab=readme-ov-file)
 - [LiDAR point cloud of the West Hall, Faculty of Architecture and the Built Environment, TU Delft (ZEB Horizon handheld scanner, several point densities, 2025)](https://research.tudelft.nl/en/datasets/lidar-point-cloud-data-of-west-hall-of-faculty-of-architecture-an/)
 - [Mesoscopic_photogrammetry_with_an_unstabilized_phone_camera](https://figshare.com/articles/dataset/Mesoscopic_photogrammetry_with_an_unstabilized_phone_camera_-_datasets/13363574)
+- [HSRD-100, Digital Reality Lab](https://huggingface.co/datasets/digitalrealitylab/HSRD-100): 100 full-body human scans (10 people × 10 poses) from a 112-camera photogrammetry rig, with source photos, RealityCapture data, OBJ meshes in 4 LODs, textures and metadata (CC BY 4.0, ~246 GB)
 
 # Datasets for point cloud classification
 
